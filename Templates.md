@@ -14,7 +14,7 @@ start = <Country>
 <Country> {
  rdf:type :Country ,
  rdfs:label xs:string, 
- qb:observation <observation>*
+ qb:observation @<observation>*
 } 
 
 <Observation> {
