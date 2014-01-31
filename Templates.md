@@ -45,11 +45,10 @@ ex:ESP a ex:Country ;
      qb:observation ex:ob1, ex:obs2 .
 
 ex:obs1 a qb:Observation, ex:value 12 .
-
 ex:obs2 a qb:Observation, ex:value 43 .
 ```
 
-The output should be:
+The generated HTML output will be:
 
 ```html
 <h1>Country: Spain</h1>
