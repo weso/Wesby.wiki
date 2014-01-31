@@ -1,4 +1,7 @@
-Wesby will allow users to associate templates to different RDF shapes. RDF shapes will be defined using simplified ShEx expressions. 
+## Generating HTML from RDF shapes
+
+Wesby will allow users to associate templates to different RDF shapes. 
+RDF shapes will be defined using simplified ShEx expressions. 
 
 Example:
 
