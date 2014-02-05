@@ -78,14 +78,4 @@ The generated HTML output will be:
 </ul>
 ```
 
-## Generating JSON
-
-A similar example can be used to generate JSON output. For example:
-
-{ "country": "{{rdfs:label}}" },
-  "observations": [
-    {{#qb:observation}} {"value": {{ex:value}} } {{/qb:observation}} 
-   ]
-}
-```
 
