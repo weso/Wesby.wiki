@@ -64,7 +64,9 @@ Linking that output with a Mustache template in file `country.mustache`:
 ```HTML
 <h1>Country: {{country}}</h1>
 <ul>
-<li>value: {{#observations}}{{value}}{{/observations}}
+  {{#observations}}
+    <li>value: {{value}}</li>
+  {{/observations}}
 </ul>
 ```
 
