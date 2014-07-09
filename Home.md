@@ -1,1 +1,2 @@
-Welcome to the wfLodPortal wiki!
+## Resources
+* [Configuration](https://github.com/weso/Wesby/wiki/)
