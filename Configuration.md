@@ -1,5 +1,3 @@
-# Configure your application
-
 Before starting to develop with Wesby you need to set the config files to match the needs of your Linked Data endpoint. All the configuration files are inside the `conf` folder.
 
 ## endpoint.properties
