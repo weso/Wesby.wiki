@@ -6,9 +6,9 @@ To better comprehend how this templates work we'll show you some examples:
 
 Suppose that your RDF model represents an index of molecules linked to their discoverer and these to their country of origin. You could use three different classes to model these resources so that some of the triples could look like these:
 
-ex:Caffeine rdf:type ex:Molecule
-ex:Friedlieb rdf:type ex:Scientist
-ex:Germany rdf:type ex:Country
+`ex:Caffeine rdf:type ex:Molecule`
+`ex:Friedlieb rdf:type ex:Scientist`
+`ex:Germany rdf:type ex:Country`
 
 As you can see, we have the classes "ex:Scientist", ex:Country and ex:molecule to model our index. 
 
