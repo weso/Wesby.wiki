@@ -12,7 +12,7 @@ ex:Friedlieb rdf:type ex:Scientist
 ex:Germany rdf:type ex:Country
 ```
 
-As you can see, we have the classes "ex:Scientist", ex:Country and ex:molecule to model our index. 
+As you can see, we have the classes `ex:Scientist`, `ex:Country` and `ex:molecule` to model our index. 
 
 
 
