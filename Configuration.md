@@ -11,7 +11,7 @@ This file contains the configuration of the SPARQL endpoint
 * `sparql.expiration=7200`
 * `portal.title = Title of your website`
 * `portal.license = License of your website`
-* `templates.uri` = http://localhost:9000/assets/templates/
+* `templates.uri = http://localhost:9000/assets/templates/`
   * URI to the templates directory
 
 ## Setting up the cache
