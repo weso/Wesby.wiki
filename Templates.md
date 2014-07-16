@@ -1,4 +1,4 @@
-### Template binding
+## Template binding
 You have probably noted that most of the time that we browse a Linked Data website it just shows a list of properties associated to each resource, but it offers little meaningful information. To fix this, Wesby lets you bind each rdf:type to a custom template, allowing you to add graphics, images, tables or any other visual representation to your templates, turning your raw data into useful information. 
 
 To better comprehend how this templates work we'll show you some examples:
