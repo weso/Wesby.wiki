@@ -13,6 +13,7 @@ ex:Germany rdf:type ex:Country
 ```
 
 As you can see, we have the classes `ex:Scientist`, `ex:Country` and `ex:molecule` to model our index. By default, this resources are shown like a table of properties associated to their values, kind of like Pubby and Elda do. However, you can bind this classes in the file `template-mapping.json`, this file is located in the folder `public/templates` and has the following format:
+###### template-mapping.json
 ```
 {
     "http://example.com/Concept1" : "concept1",
@@ -23,4 +24,56 @@ It just specifies a mapping between the concept URIs and the name of the templat
 
 This templates only apply to the header and main section of the HTML page, if you want to modify other parts of the page you need to edit the file `main.scala.html`. To change the style of the page just add new CSS files to `public/stylesheets` or modify the included ones.
 
+## Partials
 
+Most of the templates you will use, if not all, will probably have some common sections. To prevent code duplication you can use Mustache partials in your templates, nonetheless we have simplified its addition to keep them "Logic-less". Let's see an example:
+
+Suppose we want to make the following Person template more reusable:
+###### person.mustache
+```
+<h1>{{cachedLabel}}</h1>
+<h2><a href={{rdfType}}>{{rdfTypeLabel}}</a></h2>
+
+<img src="photo-src" alt="Person photo"/>
+
+<h3>Subjects:</h3>
+  {{#subjects}}
+    <h4>{{sub}}</h4>
+  {{/subjects}}
+<h3>Predicates:</h3>
+  {{#predicates}}
+    <h4>{{pred}}</h4>
+  {{/predicates}}
+```
+We can divide this template in three different parts: header, photo and data-table. The header and data-table will be the reusable parts, so we can make two partials from them. To make it so, we have to first declare the partials in the file `partials.json`, inside the partials folder in `public/templates/`. This file contains just a Json array with the names of the partials:
+###### partials.json
+```
+[
+  header,
+  data-table
+]
+```
+We can then create the partials in two files:
+###### header.mustache
+```
+<h1>{{cachedLabel}}</h1>
+<h2><a href={{rdfType}}>{{rdfTypeLabel}}</a></h2>
+```
+###### data-table.mustache
+```
+<h3>Subjects:</h3>
+  {{#subjects}}
+    <h4>{{sub}}</h4>
+  {{/subjects}}
+<h3>Predicates:</h3>
+  {{#predicates}}
+    <h4>{{pred}}</h4>
+  {{/predicates}}
+```
+And we add them to the template like this:
+###### person.mustache
+```
+{{> header}}
+<img src="photo-src" alt="Person photo" />
+{{> data-table}}
+```
