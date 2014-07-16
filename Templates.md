@@ -12,7 +12,7 @@ ex:Friedlieb rdf:type ex:Scientist
 ex:Germany rdf:type ex:Country
 ```
 
-As you can see, we have the classes `ex:Scientist`, `ex:Country` and `ex:molecule` to model our index. By default, this resources are shown like a table of properties associated to their values, kind of like Pubby and Elda do. However, you can bind this classes in the file `template-mapping.json`, this file is located in the folder `public/templates` and has the following format:
+As you can see, we have the classes `ex:Scientist`, `ex:Country` and `ex:molecule` to model our index. By default, this resources are shown like a table of properties associated to their values, kind of like Pubby and Elda do. However, you can bind this classes to templates in the file `template-mapping.json`, this file is located in the folder `public/templates` and has the following format:
 ###### template-mapping.json
 ```
 {
