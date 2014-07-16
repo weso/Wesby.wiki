@@ -16,11 +16,12 @@ As you can see, we have the classes `ex:Scientist`, `ex:Country` and `ex:molecul
 ###### template-mapping.json
 ```
 {
-    "http://example.com/Concept1" : "concept1",
-    "http://example.com/Concept2" : "concept2"
+    "http://example.com/Molecule" : "molecule",
+    "http://example.com/Scientist" : "scientist",
+    "http://example.com/Country" : "country"
 }
 ```
-It just specifies a mapping between the concept URIs and the name of the template. Then you have to put your templates in the folder `public/templates` with the `.mustache` extension, in this case you should create the templates `concept1.mustache` and `concept2.mustache`. By default, all the classes that are not mapped in `template-mapping.json` will be mapped to the template `undefined.mustache`, you can base your templates in this one if you like.
+It just specifies a mapping between the concept URIs and the name of the template. Then you have to put your templates in the folder `public/templates` with the `.mustache` extension, in this case you should create the templates `molecule.mustache`, `scientist.mustache` and `country.mustache`. By default, all the classes that are not mapped in `template-mapping.json` will be mapped to the template `undefined.mustache`, you can base your templates in this one if you like.
 
 This templates only apply to the header and main section of the HTML page, if you want to modify other parts of the page you need to edit the file `main.scala.html`. To change the style of the page just add new CSS files to `public/stylesheets` or modify the included ones.
 
