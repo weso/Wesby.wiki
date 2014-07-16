@@ -77,3 +77,4 @@ And we add them to the template like this:
 <img src="photo-src" alt="Person photo" />
 {{> data-table}}
 ```
+As a final note, be careful to **avoid infinite loops** when nesting the partials.
