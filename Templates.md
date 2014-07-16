@@ -28,6 +28,7 @@ This templates only apply to the header and main section of the HTML page, if yo
 This templates are built with **HTML**, **CSS** and **[Mustache](http://mustache.github.io/mustache.5.html)**, so that you don't need to implement any business logic to get them working. They are generated client-side, so that you can add new templates without recompiling your application. 
 
 ## Access to data
+To access the data from the templates Wesby provides a Json web service. You can learn about the data format [here](https://github.com/weso/Wesby/wiki/Json-web-service). 
 ## Partials
 Most of the templates you will use, if not all, will probably have some common sections. To prevent code duplication you can use Mustache partials in your templates, nonetheless we have simplified its addition to keep them "Logic-less". Let's see an example:
 
