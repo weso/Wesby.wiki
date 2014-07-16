@@ -1,6 +1,5 @@
+### Template binding
 You have probably noted that most of the time that we browse a Linked Data website it just shows a list of properties associated to each resource, but it offers little meaningful information. To fix this, Wesby lets you bind each rdf:type to a custom template, allowing you to add graphics, images, tables or any other visual representation to your templates, turning your raw data into useful information. 
-
-This templates are built with **HTML**, **CSS** and **[Mustache](http://mustache.github.io/mustache.5.html)**, so that you don't need to implement any business logic to get them working. They are generated client-side, so that you can add new templates without recompiling your application. 
 
 To better comprehend how this templates work we'll show you some examples:
 
@@ -25,8 +24,11 @@ It just specifies a mapping between the concept URIs and the name of the templat
 
 This templates only apply to the header and main section of the HTML page, if you want to modify other parts of the page you need to edit the file `main.scala.html`. To change the style of the page just add new CSS files to `public/stylesheets` or modify the included ones.
 
-## Partials
+## Syntax
+This templates are built with **HTML**, **CSS** and **[Mustache](http://mustache.github.io/mustache.5.html)**, so that you don't need to implement any business logic to get them working. They are generated client-side, so that you can add new templates without recompiling your application. 
 
+## Access to data
+## Partials
 Most of the templates you will use, if not all, will probably have some common sections. To prevent code duplication you can use Mustache partials in your templates, nonetheless we have simplified its addition to keep them "Logic-less". Let's see an example:
 
 Suppose we want to make the following Person template more reusable:
