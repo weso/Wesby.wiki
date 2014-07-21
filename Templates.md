@@ -53,8 +53,8 @@ We can divide this template in three different parts: header, photo and data-tab
 ###### partials.json
 ```
 [
-  header,
-  data-table
+  "header",
+  "data-table"
 ]
 ```
 We can then create the partials in two files:
