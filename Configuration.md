@@ -4,7 +4,8 @@ Before starting to develop with Wesby you need to set the config files to match 
 This file contains the configuration of the SPARQL endpoint
 * `sparql.endpoint=http://url.to.your/sparql`
   * URL of the SPARQL endpoint
-* `sparql.baseuri=http://your.domain.org/`
+* `sparql.baseuri=http://data.example.org/`
+  * Domain of the dataset
 * `sparql.actualuri=http://localhost:9000/`
   * Note that if you use a port other than 9000 you have to launch the application with `activator "run <portNumber>"` 
 * `sparql.index=/index/path`
