@@ -9,6 +9,7 @@ This file contains the configuration of the SPARQL endpoint
 * `sparql.actualuri=http://localhost:9000/`
   * Note that if you use a port other than 9000 you have to launch the application with `activator "run <portNumber>"` 
 * `sparql.index=/index/path`
+  * Path to the index page
 * `sparql.expiration=7200`
 * `portal.title = Title of your website`
 * `portal.license = License of your website`
