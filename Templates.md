@@ -30,11 +30,11 @@ This templates are built with **HTML**, **CSS** and **[Mustache](http://mustache
 ## Access to data
 To access the data from the templates Wesby provides a Json web service. You can learn about the data format [here](https://github.com/weso/Wesby/wiki/Json-web-service). This data can be accessed using [Mustache](http://mustache.github.io/mustache.5.html) tags. If you want to access this data with Javascript to make advanced visualizations, you can use the **WESBY** global object. This object stores the following data:
 
-WESBY.routes: routes for the AJAX petitions
-WESBY.template: downloaded template
-WESBY.templateName: name of the template
-WESBY.data: JSON data fron the web service
-WESBY.partials: partials
+* WESBY.routes: routes for the AJAX petitions
+* WESBY.template: downloaded template
+* WESBY.templateName: name of the template
+* WESBY.data: JSON data fron the web service
+* WESBY.partials: partials
 
 ## Partials
 Most of the templates you will use, if not all, will probably have some common sections. To prevent code duplication you can use Mustache partials in your templates, nonetheless we have simplified its addition to keep them "Logic-less". Let's see an example:
