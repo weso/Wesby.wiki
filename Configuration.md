@@ -2,7 +2,7 @@ Before starting to develop with Wesby you need to set the config files to match 
 
 ## endpoint.properties
 This file contains the configuration of the SPARQL endpoint
-* `sparql.endpoint=http://url.to.your/sparql`
+* `sparql.endpoint=http://data.example.org/sparql`
   * URL of the SPARQL endpoint
 * `sparql.baseuri=http://data.example.org/`
   * Domain of the dataset
