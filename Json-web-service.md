@@ -51,3 +51,4 @@ Json schema
   }
 }
 ```
+As an example, you can get the RDF type of an object from Mustace with the tag `{{rdfType}}`.
