@@ -1,3 +1,5 @@
+Wesby has a web service that serves the JSON data for each resource. You can get the data for each RDF resource in the route: `/data/*uri`, Where `*uri` is the route of the resource, and see the structure of the data. The basic structure of the data format is the following:
+
 Json schema
 
 ```
