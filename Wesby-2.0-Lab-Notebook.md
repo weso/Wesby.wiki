@@ -7,12 +7,16 @@ This document will act as a lab notebook for the development of Wesby.
 The new system will have i18n, so I created a few messages files and set up i18n in the project. It is working fine.
 I also rethought the URI dereferencing strategy followed in 1.0. The old system used URIs did dereferencing like this: 
 > http://example.org/resource/subject 
+
 > --303--> 
+
 > http://example.org/resource/subject?format=html
 
 The new system will do it like this:
 > http://example.org/resource/subject 
+
 > --303--> 
+
 > http://example.org/resource/subject.html
 
 The rationale behind this is based in the _Cool URIs_ guidelines described [here](http://linkeddatabook.com/editions/1.0/#htoc38).
