@@ -2,8 +2,10 @@ This document will act as a lab notebook for the development of Wesby.
 
 ***
 
+## 2015/05/06
+Travis is working again.
 
-## 2015/05/06 I18n and dereferencing
+## 2015/04/06 I18n and dereferencing
 The new system will have i18n, so I created a few messages files and set up i18n in the project. It is working fine.
 I also rethought the URI dereferencing strategy followed in 1.0. The old system used URIs did dereferencing like this: 
 > http://example.org/resource/subject --303--> 
@@ -23,7 +25,8 @@ The rationale behind this is based in the _Cool URIs_ guidelines described [here
 
 ### Problems:
 Turns out Travis is not working...
-## 2015/04/06 Fresh start
+
+## 2015/03/06 Fresh start
 In the next months I will rewrite Wesby from scratch. 
 
 The new system will be written in Play Framework 2.4.0, with Banana-RDF.
