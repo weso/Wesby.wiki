@@ -6,16 +6,12 @@ This document will act as a lab notebook for the development of Wesby.
 ## 2015/05/06 I18n and dereferencing
 The new system will have i18n, so I created a few messages files and set up i18n in the project. It is working fine.
 I also rethought the URI dereferencing strategy followed in 1.0. The old system used URIs did dereferencing like this: 
-> http://example.org/resource/subject 
-
-> --303--> 
+> http://example.org/resource/subject --303--> 
 
 > http://example.org/resource/subject?format=html
 
 The new system will do it like this:
-> http://example.org/resource/subject 
-
-> --303--> 
+> http://example.org/resource/subject --303--> 
 
 > http://example.org/resource/subject.html
 
