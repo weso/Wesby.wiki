@@ -4,6 +4,7 @@ This document will act as a lab notebook for the development of Wesby.
 
 ## 2015/05/06
 Travis is working again.
+I added a simple QueryEngine to test Banana-RDF. It's working. 
 
 ## 2015/04/06 I18n and dereferencing
 The new system will have i18n, so I created a few messages files and set up i18n in the project. It is working fine.
