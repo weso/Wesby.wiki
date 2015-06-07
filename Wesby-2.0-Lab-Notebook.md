@@ -2,6 +2,9 @@ This document will act as a lab notebook for the development of Wesby.
 
 ***
 
+## 2015/05/07
+I created a docs branch for Read The Docs documentation.
+
 ## 2015/05/06
 Travis is working again.
 I added a simple QueryEngine to test Banana-RDF. It's working. 
