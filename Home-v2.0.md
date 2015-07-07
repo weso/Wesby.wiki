@@ -3,6 +3,7 @@ In the next months we will be **rewriting Wesby from scratch**. The planned new 
 * **Internationalisation:** language selection and support for RDF language tags.
 * **Banana-RDF:** the new version will use Banana-RDF instead of Jena.
 * **Admin panel and editing:** ability to edit the RDF resources by the site admins.
+* **LDP:** it will implement the Linked Data Protocol.
 * **[SHACL](http://w3c.github.io/data-shapes/data-shapes-primer/) support:** template binding using SHACL shapes.
 * **Search engine:** ability to search within the dataset.
 * (Maybe) Linked Data Fragments support.
