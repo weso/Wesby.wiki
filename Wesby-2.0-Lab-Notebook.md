@@ -2,6 +2,11 @@ This document will act as a lab notebook for the development of Wesby.
 
 ***
 ## 2015/07/07
+### Reminder on running the Fuseki test server
+    cd fuseki
+    fuseki-server --update --mem /ds
+
+## 2015/07/07
 I'm evaluating if Wesby should implement the Linked Data Platform. It makes sense since Wesby works on RDF resources (it always retrieves the HTML representation of an RDF resource). Furthermore, one of the goals for version 2.0 is the ability to edit this resources from within the browser. This could be achieved using using HTTP methods like the LDP specification describes.
 
 ## 2015/07/06
