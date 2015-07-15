@@ -1,6 +1,9 @@
 This document will act as a lab notebook for the development of Wesby.
 
 ***
+## 2015/15/07
+The query engine will have methods that query the SPARQL endpoint and return the results as Rdf#Solutions. Later, this solutions will be rendered in the suitable format for the requested MIME type. Today, I added a plain text renderer and modified the select queries.
+
 ## 2015/14/07
 I added an early prototype of text/plain dereferencing.
 
