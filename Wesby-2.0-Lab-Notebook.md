@@ -1,6 +1,9 @@
 This document will act as a lab notebook for the development of Wesby.
 
 ***
+## 2015/14/07
+I added an early prototype of text/plain dereferencing.
+
 ## 2015/07/07
 ### Reminder on running the Fuseki test server
     cd fuseki
