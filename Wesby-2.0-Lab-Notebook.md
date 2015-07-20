@@ -1,8 +1,11 @@
 This document will act as a lab notebook for the development of Wesby.
 
 ***
+## 2015/20/07
+Wesby will try to comply, to the extent possible, with the LDP specification. To achieve this, I added the official W3C LDP test suite to the project and will gradually implement the different tests. My goal is not to make a perfect implementation of the LDP but I will try to stick to the standards.
+
 ## 2015/15/07
-The query engine will have methods that query the SPARQL endpoint and return the results as Rdf#Solutions. Later, this solutions will be rendered in the suitable format for the requested MIME type. Today, I added a plain text renderer and modified the select queries.
+The query engine will have methods that query the SPARQL endpoint and return the results as Rdf#Solutions or Rdf#Graph. Later, this solutions will be rendered in the suitable format for the requested MIME type. Today, I added a plain text renderer and modified the select queries.
 
 ## 2015/14/07
 I added an early prototype of text/plain dereferencing.
