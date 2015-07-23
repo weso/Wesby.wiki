@@ -1,6 +1,9 @@
 This document will act as a lab notebook for the development of Wesby.
 
 ***
+## 2015/23/07
+In the past few days I added more serialising formats. Now I'm adding basic support for LDPC resources (containers).
+
 ## 2015/20/07
 Wesby will try to comply, to the extent possible, with the LDP specification. To achieve this, I added the official W3C LDP test suite to the project and will gradually implement the different tests. My goal is not to make a perfect implementation of the LDP but I will try to stick to the standards.
 
