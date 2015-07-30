@@ -1,6 +1,16 @@
 This document will act as a lab notebook for the development of Wesby.
 
 ***
+## 2015/31/07
+### Template matching in Wesby 2.0
+In the previous version, Wesby matches each resource to its template using the ```rdf:type``` property. If this property doesn't exist, or there is no matching template, it applies the default template.
+
+This system faces several problems: What happens when a resource has more than one type? We could select a random one, and maybe give the user the option to choose the most appropriate. What if this property is wrong? It may mess up the template, or apply the wrong one.
+
+As of Wesby 2.0, we've come up with a better alternative: 
+
+Each template will have a corresponding [SHACL](http://w3c.github.io/data-shapes/shacl/) shape, and Wesby will try to match the resources against them using [ShExcala](http://labra.github.io/ShExcala/). This library will report which shape matches the resource, so we can just apply the corresponding template. What if the resource doesn't match any shape? It will just apply the default version, just like the previous version. It may well be that the resource is supposed to be of a certain type but it has an error. In this case, it won't match any shape, but it won't fail rendering either.
+
 ## 2015/23/07
 In the past few days I added more serialising formats. Now I'm adding basic support for LDPC resources (containers).
 
