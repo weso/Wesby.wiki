@@ -13,8 +13,8 @@ Each template will have a corresponding [SHACL](http://w3c.github.io/data-shapes
 
 ### Notes about ShExcala
 ####Matching: 
-val schema = Schema.fromFile("path", "SHEXC")
-es.weso.shex.Matcher(schema, rdf)
+    val schema = Schema.fromFile("path", "SHEXC")
+    es.weso.shex.Matcher(schema, rdf)
 
 ## 2015/23/07
 In the past few days I added more serialising formats. Now I'm adding basic support for LDPC resources (containers).
