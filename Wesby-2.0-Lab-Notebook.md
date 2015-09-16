@@ -16,6 +16,9 @@ Each template will have a corresponding [SHACL](http://w3c.github.io/data-shapes
     val schema = Schema.fromFile("path", "SHEXC")
     es.weso.shex.Matcher(schema, rdf)
 
+    shexcala --schema issue-simple.shex --endpoint http://example.org/ds/query --node http://example.org/Bob
+    shexcala --schema issues.shex --data issues.ttl
+
 ## 2015/23/07
 In the past few days I added more serialising formats. Now I'm adding basic support for LDPC resources (containers).
 
