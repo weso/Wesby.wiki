@@ -9,7 +9,7 @@ This system faces several problems: What happens when a resource has more than o
 
 As of Wesby 2.0, we've come up with a better alternative: 
 
-Each template will have a corresponding [SHACL](http://w3c.github.io/data-shapes/shacl/) shape, and Wesby will try to match the resources against them using [ShExcala](http://labra.github.io/ShExcala/). This library will report which shape matches the resource, so we can just apply the corresponding template. What if the resource doesn't match any shape? It will just apply the default version, just like the previous version. It may well be that the resource is supposed to be of a certain type but it has an error. In this case, it won't match any shape, but it won't fail rendering either.
+Each template will have a corresponding [SHACL](http://w3c.github.io/data-shapes/shacl/) shape, and Wesby will try to match the resources against them using [ShExcala](http://labra.github.io/ShExcala/). This library will report which shape matches the resource, so we can just apply the corresponding template. What if the resource doesn't match any shape? It will just apply the default shape, just like the previous version. It may well be that the resource is supposed to be of a certain type but it has an error. In this case, it won't match any shape, but it won't fail rendering either.
 
 ### Notes about ShExcala
 ####Matching: 
