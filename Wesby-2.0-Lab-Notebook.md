@@ -17,7 +17,7 @@ Each template will have a corresponding [SHACL](http://w3c.github.io/data-shapes
     es.weso.shex.Matcher(schema, rdf)
 
     shexcala --schema issue-simple.shex --endpoint http://example.org/ds/query --node http://example.org/Bob
-    shexcala -e http://156.35.95.49:3030/wesby-test/query -n http://example.org/issue1 -s issue-simple.shex -l http://example.org/IssueShape
+    shexcala -e http://example.org/ds/query -n http://example.org/issue1 -s issue-simple.shex -l http://example.org/IssueShape
     shexcala --schema issues.shex --data issues.ttl
 
 ## 2015/23/07
