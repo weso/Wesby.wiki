@@ -3,7 +3,7 @@ This document will act as a lab notebook for the development of Wesby.
 ***
 ## 2015/05/11
 ### Notes about the templates
-
+´´´
 <h1>{{rdfs:label}}</h1>
 <h2>{{rdf:type}}</h2>
 
@@ -20,7 +20,7 @@ This document will act as a lab notebook for the development of Wesby.
   </tr>
 {{/each}}
 </table>
-
+´´´
 ## 2015/31/07
 ### Template matching in Wesby 2.0
 In the previous version, Wesby matches each resource to its template using the ```rdf:type``` property. If this property doesn't exist, or there is no matching template, it applies the default template.
