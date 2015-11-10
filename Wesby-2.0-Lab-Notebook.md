@@ -4,22 +4,24 @@ This document will act as a lab notebook for the development of Wesby.
 ## 2015/05/11
 ### Notes about the templates
 ```
-<h1>{{rdfs:label}}</h1>
-<h2>{{rdf:type}}</h2>
-
-<h3>Properties:</h3>
-<table>
-  <th>
-    <td>Property</td>
-    <td>Value</td>
-  <th>
-{{#each this}}
-  <tr>
-    <td>{{@key}}</td>
-    <td>{{this}}</td>
-  </tr>
-{{/each}}
-</table>
+{{#with this}}
+<h1>{{@graph.label}}</h1>
+  <h2>Properties</h2>
+  <table>
+    <tr>
+      <th>Property</th>
+      <th>Value</th>
+    <tr>
+    {{#[@graph]}}
+      {{#each this}}
+        <tr>
+          <td>{{@key}}</td>
+          <td>{{this}}</td>
+        </tr>
+      {{/each}}
+    {{/[@graph]}}
+  </table>
+{{/with}}
 ```
 ## 2015/31/07
 ### Template matching in Wesby 2.0
