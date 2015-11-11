@@ -15,12 +15,13 @@ This document will act as a lab notebook for the development of Wesby.
     {{#[@graph]}}
       {{#each this}}
         <tr>
-          <td>{{@key}}</td>
+          <td>{{[@context].xsd}}{{@key}}</td>
           <td>{{this}}</td>
         </tr>
       {{/each}}
     {{/[@graph]}}
   </table>
+      {{[@context].xsd}}
 {{/with}}
 ```
 ## 2015/31/07
