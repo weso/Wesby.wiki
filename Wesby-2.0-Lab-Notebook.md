@@ -1,6 +1,32 @@
 This document will act as a lab notebook for the development of Wesby.
 
 ***
+## 2016/01/15
+Happy new year! :fireworks: 
+
+### Search in Wesby
+Wesby will include a search engine that will retrieve resources based on text queries input by the user.
+In the first iteration the search engine will search the resources by its label. Some sort of ranking system will be needed to decide which resources are more relevant.
+A next step will be to search not only by label but also by resource type (rdf:type for example). Extending this functionality, Wesby could search resources by label and any kind of properties, not only its type. This basic search engine can be easily built translating GET requests to SPARQL queries. Something like the following:
+
+    http://example.org/data/search?q=query&qp=property&type=type
+
+    http://example.org/data/search?q=Bob&qp=foaf:name&type=foaf:Person 
+    SELECT ?label WHERE {
+      ?q a foaf:Person .
+      ?q foaf:name ?label
+      FILTER regex(?label, "Bob", "i")
+    }
+
+    http://example.org/data/search?q=Bob&p=foaf:name&tp=dct:subject&to=dbc:Living_people
+    SELECT ?label WHERE {
+      ?q dct:subject dbc:Living_people .
+      ?q foaf:name ?label
+      FILTER regex(?label, "Bob", "i")
+    }
+
+Finally, it should implement a full text search engine. This could be achieved using a RDF index, using Apache Lucene or a similar technology.
+
 ## 2015/05/11
 ### Notes about the templates
 ```
